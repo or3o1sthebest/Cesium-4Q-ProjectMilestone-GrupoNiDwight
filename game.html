@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Therapy game</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="GRUPO NI DWIGHT">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="game" onload = "processData()" class ="game-screen">
+    <div id = "fade-screen"></div>
+    <h2 id="greetings"></h2>
+    
+
+    <img id="char-img" src= "sirkyle-neutral-not-talking.jpg" alt="Sir Kyle">
+    <div id="score">Score: 0</div>
+    <div id="dialogue"></div>
+    <div id="choice-1">
+        <button id="good-btn" onclick="good(event)"></button>
+        <button id="bad-btn" onclick="bad(event)"></button>
+        <button id="third-btn" onclick="third(event)"></button>
+    </div>
+    <button id="next-client-btn" onclick="nextClient(event)">Next</button>
+
+    <div id="end-screen">
+        <div id="end-content">
+            <h2 id="end-score"></h2>
+            <p id="end-message"></p>
+            <button id="play-again-btn" onclick="restartGame(event)">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

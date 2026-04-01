@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+        <head>
+                <title>Therapy game</title>
+
+                <meta charset="UTF-8">
+                <meta name="author" content="GRUPO NI DWIGHT">
+                <link rel ="stylesheet" href = "style.css">
+                <meta name = "viewport"
+                        content = "width = device-width, initial-scale = 1.0">
+            </head>
+            <body class = "homepage">
+                <form name = "therapist-form" action = "game.html" class = "therapist-form" onreset="deleteUsername()">
+                    <div class = "group">
+                        <label for = "username" class = "username-enter">What is your name Doctor? </label>
+                        <br><br>
+                        <input type = "text" name = "username" id = "username" required pattern = "[A-Za-z0-9_]+$" title = "Name cannot contain spaces or certain special characters" class = "input">
+                        <br><br>
+
+                        <button type = "button" onclick = "saveUsername()">Remember Me</button>
+                        <br><br>
+                        <button type = "submit">Submit</button>
+                        <button type = "reset">Reset</button>
+                    </div>
+                </form>
+                <script src = "homepage.js"></script>
+            </body>
+    </html>
